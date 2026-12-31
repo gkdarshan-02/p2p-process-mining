@@ -1,0 +1,11 @@
+from_step,to_step,times,median_days,total_waiting_days
+Record Invoice Receipt,Clear Invoice,122523,37.9,5532719.0
+Record Goods Receipt,Record Invoice Receipt,151368,10.1,3103495.0
+Create Purchase Order Item,Record Goods Receipt,120289,9.1,1728140.0
+Remove Payment Block,Clear Invoice,44721,28.9,1696269.0
+Record Invoice Receipt,Remove Payment Block,30943,7.6,683388.0
+Create Purchase Order Item,Change Quantity,9754,10.1,193426.0
+Clear Invoice,Cancel Invoice Receipt,2117,85.0,178227.0
+Create Purchase Order Item,Record Invoice Receipt,11606,11.2,164374.0
+Receive Order Confirmation,Record Goods Receipt,20173,5.1,152272.0
+Clear Invoice,Record Invoice Receipt,3904,4.0,126354.0

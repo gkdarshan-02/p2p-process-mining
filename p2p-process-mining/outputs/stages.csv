@@ -1,0 +1,4 @@
+stage,median_days
+1. Order to goods receipt,10.0
+2. Goods receipt to invoice receipt,9.0
+3. Invoice receipt to payment,44.0

@@ -1,0 +1,7 @@
+path,items,percent
+Create Purchase Order Item > Record Goods Receipt > Record Invoice Receipt > Clear Invoice,79761,45.3
+Create Purchase Order Item > Record Goods Receipt > Record Invoice Receipt > Remove Payment Block > Clear Invoice,18980,10.8
+Create Purchase Order Item > Receive Order Confirmation > Record Goods Receipt > Record Invoice Receipt > Clear Invoice,14149,8.0
+Create Purchase Order Item > Record Invoice Receipt > Record Goods Receipt > Remove Payment Block > Clear Invoice,9261,5.3
+Create Purchase Requisition Item > Create Purchase Order Item > Record Goods Receipt > Record Invoice Receipt > Clear Invoice,4665,2.6
+Create Purchase Order Item > Change Quantity > Record Goods Receipt > Record Invoice Receipt > Clear Invoice,4140,2.4

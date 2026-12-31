@@ -1,0 +1,8 @@
+duckdb==2.0.1
+pandas==3.0.6
+scikit-learn==1.9.1
+pm4py==2.7.23.18
+streamlit==1.69.0
+matplotlib==3.11.2
+graphviz==0.21
+pytest

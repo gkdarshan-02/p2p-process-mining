@@ -1,0 +1,5 @@
+issue,items_affected,median_days_with,median_days_without
+Payment block removed,46344,90.0,76.0
+Quantity changed,13050,99.0,78.0
+Price changed,8838,92.0,78.0
+Invoice receipt cancelled,5862,78.0,79.0
