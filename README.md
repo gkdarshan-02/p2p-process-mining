@@ -1,2 +1,1 @@
-Streamlit app - p2p-process-mining
-.streamlit.app
+Streamlit app - p2p-process-mining.streamlit.app
